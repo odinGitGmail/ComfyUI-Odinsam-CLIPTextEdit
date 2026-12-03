@@ -21,6 +21,9 @@
     <b>分类：</b> <code>OdinSam/CLIPTextEdit</code> ·
     <b>Registry：</b> <code>odinsam-clip-text-edit</code>
   </p>
+  <p>
+    <img src="docs/images/node.png" alt="CLIP 文本编辑节点外观" width="420">
+  </p>
 </div>
 
 ## 功能

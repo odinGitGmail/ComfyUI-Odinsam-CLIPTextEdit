@@ -22,6 +22,9 @@
     <b>Category:</b> <code>OdinSam/CLIPTextEdit</code> ·
     <b>Registry:</b> <code>odinsam-clip-text-edit</code>
   </p>
+  <p>
+    <img src="docs/images/node.png" alt="CLIP text editor node" width="420">
+  </p>
 </div>
 
 ## Features
